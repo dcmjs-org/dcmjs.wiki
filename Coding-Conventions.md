@@ -11,6 +11,9 @@
 # Documentation
 * TBD
 
+# Testing
+* TBD
+
 # Language
 * target "modern and future" browsers
   * transpiling for older environments should be handled elsewhere
