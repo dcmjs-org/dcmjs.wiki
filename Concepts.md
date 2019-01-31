@@ -39,8 +39,6 @@ dicomweb.instance(studyInstanceUID, seriesInstanceUID, sopInstanceUID).then(arra
 
 Here is an actual example how to chain the methods `instances()` and `instance()` which first get the meta data of all instances within a given DICOM series and then use the instance UID to retrieve the data for every instance.
 
-The result of this method `loadDicomSeries` also returns a Promise which can be used in an application to wait until the data is loaded an then visualize it.
-
 ```js
 function loadDicomSeries(studyInstanceUID, seriesInstanceUID, seriesContainer){
     let promise = new Promise(function (resolve, reject) {
@@ -63,6 +61,7 @@ function loadDicomSeries(studyInstanceUID, seriesInstanceUID, seriesContainer){
 }
 
 ```
+> The result of this method `loadDicomSeries` also returns a Promise which can be used in an application to wait until the data is loaded an then visualize it. Besides the series information, the method expects an object of the container class `DICOMZero` where the data is downloaded and preserved to transfer it to a viewer.
 
 ## Viewer class
 
@@ -95,7 +94,7 @@ But first, the Viewer must be informed that there is a dicom dataset which is re
 
 The data stored within `Viewer.datasets` is added to the so called `Viewer.baseStack` by just calling `Viewer.display()` which uses one of the add methods according to the type of image:
 
-![](https://i.imgur.com/P1aoEbe.png)
+![](https://i.imgur.com/hQVs6nL.png)
 
 At the moment these loaders are implemented:
 - **dcmjsImageLoader**: standard single frame DICOM image loader
