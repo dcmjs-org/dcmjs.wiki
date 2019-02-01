@@ -20,7 +20,7 @@ function downloadProgress(progressEvent) {
 }
 
 const rootURL = 'http://<HOST>:<PORT>/dcm4chee-arc/aets/DCM4CHEE';
-const dicomweb = new DICOMWEB({
+const dicomweb = new dcmjs.DICOMWEB({
     progressCallback: downloadProgress,
     rootURL: rootURL,
 });
@@ -78,7 +78,7 @@ var viewerOptions = {
 viewerLeft = new Viewer(dicomZero.datasets, viewerOptions);
 viewerLeft.display('#viewer');
 ```
-> This example expects the dicomZero to be an instance of `DICOMZero` containing datasets. Also on the HTML DOM tree there has to be an element with an ID named `leftViewer`.
+> This example expects the dicomZero to be an instance of `DICOMZero` containing datasets. Also on the HTML DOM tree there has to be an element with an ID named `viewer`.
 
 Example on the HTML side:
 
