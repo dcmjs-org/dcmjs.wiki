@@ -34,4 +34,4 @@ The NDD format is a form of [syntactic sugar](https://en.wikipedia.org/wiki/Synt
 The valuable semantics of DICOM are often obscured by the complex syntax.  Many tools such as [dsrdump](http://support.dcmtk.org/docs-dcmrt/dsrdump.html) or [dsr2html](http://support.dcmtk.org/docs/dsr2html.html) create human readable versions of sophisticated DICOM objects, but these are one-way conversions that tend to hide the internal structure of the object.  The user of NDD should have convenient access to the elements while working within the overall organization of the original object. 
 
 # Examples
-* [This example](https://pieper.github.io/dcmjs/examples/display/index.html) supports drag-and-drop display of Part 10 DICOM files and display of corresponding NDD form.
+* <strike>[This example](https://pieper.github.io/dcmjs/examples/display/index.html) supports drag-and-drop display of Part 10 DICOM files and display of corresponding NDD form.</strike> currently broken...  See the dcmjs source code and tests instead.
